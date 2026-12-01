@@ -1,0 +1,8 @@
+Reemplaza este archivo colocando tu grabacion con el nombre exacto:
+
+  demo-01-listas-3vistas.mp4
+
+Diapositivas: Slides 11 y 12
+Duracion sugerida: 25-35 s
+Que grabar:
+Entrar a /listas, elegir NAVE A o NAVE C, alternar entre Vista Lista -> Vista Cuadricula -> Vista Croquis, buscar un comerciante y cambiar un estado Presente/Ausente.

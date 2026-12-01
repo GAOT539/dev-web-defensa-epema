@@ -1,0 +1,8 @@
+Reemplaza este archivo colocando tu grabacion con el nombre exacto:
+
+  demo-02-observaciones-permisos.mp4
+
+Diapositivas: Slide 13
+Duracion sugerida: 20-25 s
+Que grabar:
+Abrir la ficha de un comerciante, registrar una Observacion/Citacion (mostrando el campo obligatorio de No. documento) y mostrar la pestana de Permiso por rango de fechas.

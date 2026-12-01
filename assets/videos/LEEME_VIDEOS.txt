@@ -1,0 +1,22 @@
+=== GUIA DE GRABACIONES DEMO (EP-EMA) ===
+Formato recomendado: MP4 (H.264), 1920x1080, 30 fps, SIN AUDIO.
+Coloca tus archivos aqui con el NOMBRE EXACTO indicado:
+
+- demo-01-listas-3vistas.mp4 (Slides 11 y 12 | 25-35 s)
+  Guion: Entrar a /listas, elegir NAVE A o NAVE C, alternar entre Vista Lista -> Vista Cuadricula -> Vista Croquis, buscar un comerciante y cambiar un estado Presente/Ausente.
+
+- demo-02-observaciones-permisos.mp4 (Slide 13 | 20-25 s)
+  Guion: Abrir la ficha de un comerciante, registrar una Observacion/Citacion (mostrando el campo obligatorio de No. documento) y mostrar la pestana de Permiso por rango de fechas.
+
+- demo-03-reportes-bimodales.mp4 (Slide 14 | 20-30 s)
+  Guion: En /reportes, filtrar por nave y rango de fechas, mostrar la matriz con los 5 estados (P, A, Pm, J, V), pulsar Descargar PDF y Descargar Excel y mostrar el archivo generado.
+
+- demo-04-catastro-planificador.mp4 (Slides 15 y 16 | 25-35 s)
+  Guion: En /catastro filtrar un comerciante por CIU o nombre; pasar a /naves, activar Editar en el Planificador Espacial y abrir el asistente de Certificacion de Vacantes.
+
+- demo-05-control-supervisores.mp4 (Slide 17 | 20-25 s)
+  Guion: En /controlsupervisores, filtrar por supervisor, mostrar las insignias de auditoria (En Fecha / No ingreso al sistema), abrir Permisos y Cobertura y Dias No Laborables.
+
+- demo-06-ingesta-heuristica.mp4 (Slide 18 y Anexo 26 | 30-40 s)
+  Guion: En /ingreso-catastro, arrastrar archivos .xls/.xlsx/.csv, mostrar la Vista Previa de Reconciliacion en 4 pasos (cambios y duplicados 100% omitidos) y confirmar importacion.
+

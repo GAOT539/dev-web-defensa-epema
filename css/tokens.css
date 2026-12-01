@@ -1,0 +1,64 @@
+/* =========================================================
+   TOKENS DE DISEÑO — INSTITUCIONAL UTA / EP-EMA
+   Incluye escala tipográfica dinámica (--font-scale)
+   ========================================================= */
+:root {
+  /* Escala tipográfica por defecto (+12% más grande para proyector) */
+  --font-scale: 1.12;
+
+  /* Colores institucionales */
+  --navy-950: #0B2545;
+  --navy-900: #0F1D2C;
+  --blue-800: #104578;
+  --blue-700: #1E3F66;
+  --blue-600: #1E6091;
+  --blue-100: #E8F0FA;
+  --blue-50: #F0F5FF;
+
+  --gold-600: #C88A1E;
+  --gold-500: #D99B2B;
+  --gold-400: #E6B555;
+  --gold-100: #FEF3C7;
+
+  --emerald-700: #15803D;
+  --emerald-600: #166534;
+  --emerald-100: #DCFCE7;
+  --emerald-50: #ECFDF5;
+
+  --coral-500: #DC5846;
+  --rose-600: #BE123C;
+  --rose-50: #FFF1F2;
+
+  /* Superficies y neutros */
+  --surface-bg: #F7F9FC;
+  --surface-card: #FFFFFF;
+  --surface-muted: #F4F7FA;
+  --border-subtle: #D0DCE8;
+  --border-light: #E2EAF2;
+  --bar-track: #E2EAF2;
+  --bar-alt: #B8C9DB;
+
+  /* Textos */
+  --text-primary: #0F172A;
+  --text-secondary: #475A6E;
+  --text-muted: #64748B;
+  --text-on-dark: #FFFFFF;
+  --text-on-dark-muted: #CBD5E1;
+
+  /* Tipografías 100% offline */
+  --font-sans: 'Century Gothic', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Cascadia Code', 'Consolas', 'Courier New', monospace;
+
+  /* Radios y sombras */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 8px 24px rgba(11, 37, 69, 0.06);
+  --shadow-hover: 0 14px 32px rgba(11, 37, 69, 0.12);
+  --shadow-modal: 0 24px 64px rgba(11, 37, 69, 0.35);
+
+  /* Transiciones */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

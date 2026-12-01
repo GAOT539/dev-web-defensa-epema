@@ -1,0 +1,8 @@
+Reemplaza este archivo colocando tu grabacion con el nombre exacto:
+
+  demo-05-control-supervisores.mp4
+
+Diapositivas: Slide 17
+Duracion sugerida: 20-25 s
+Que grabar:
+En /controlsupervisores, filtrar por supervisor, mostrar las insignias de auditoria (En Fecha / No ingreso al sistema), abrir Permisos y Cobertura y Dias No Laborables.

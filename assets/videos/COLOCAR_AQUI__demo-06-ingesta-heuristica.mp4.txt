@@ -1,0 +1,8 @@
+Reemplaza este archivo colocando tu grabacion con el nombre exacto:
+
+  demo-06-ingesta-heuristica.mp4
+
+Diapositivas: Slide 18 y Anexo 26
+Duracion sugerida: 30-40 s
+Que grabar:
+En /ingreso-catastro, arrastrar archivos .xls/.xlsx/.csv, mostrar la Vista Previa de Reconciliacion en 4 pasos (cambios y duplicados 100% omitidos) y confirmar importacion.

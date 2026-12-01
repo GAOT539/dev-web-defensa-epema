@@ -1,0 +1,8 @@
+Reemplaza este archivo colocando tu grabacion con el nombre exacto:
+
+  demo-04-catastro-planificador.mp4
+
+Diapositivas: Slides 15 y 16
+Duracion sugerida: 25-35 s
+Que grabar:
+En /catastro filtrar un comerciante por CIU o nombre; pasar a /naves, activar Editar en el Planificador Espacial y abrir el asistente de Certificacion de Vacantes.

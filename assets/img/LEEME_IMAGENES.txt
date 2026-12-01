@@ -1,0 +1,9 @@
+=== IMAGENES YA EXTRAIDAS E INTEGRADAS ===
+Todas las imagenes reales de tu PowerPoint y repositorio ya fueron extraidas automaticamente:
+- assets/img/logo-uta.png (Logo UTA)
+- assets/img/logo-ep-ema.png (Logo EP-EMA)
+- assets/img/interfaces/01-toma-listas.png ... 08-ingreso-catastro.png
+- assets/img/interfaces/02a-vista-lista.png, 02b-vista-croquis.png, 02c-vista-cuadricula.png
+- assets/img/anexos/bodega-n-excel.png (Ejemplo real Bodega N)
+
+Si deseas actualizar alguna captura, solo sobrescribe el archivo conservando el mismo nombre exacto.
