@@ -22,7 +22,7 @@ window.DefensaSlides = (function () {
       url: 'http://servidor-epema:5050/listas',
       img: 'assets/img/interfaces/01-toma-listas.png',
       video: 'assets/videos/demo-01-listas-3vistas.mp4',
-      badges: ['27 naves oficiales', 'Inicialización diaria 02:00 AM', 'Aislamiento multi-tenant por supervisor'],
+      badges: ['27 naves oficiales', 'Inicialización diaria 02:00 AM' ],
       extraBtn: ''
     },
     {
@@ -497,7 +497,7 @@ window.DefensaSlides = (function () {
                 </tr>
                 <tr>
                   <td style="font-weight:700;color:var(--blue-800);">Dificultad de acceso</td>
-                  <td>Padrón centralizado en MySQL con roles multi-tenant.</td>
+                  <td>Padrón centralizado en MySQL.</td>
                   <td style="font-weight:800;font-family:var(--font-mono);color:var(--blue-800);font-size:1.0rem;">2.254 registros activos</td>
                 </tr>
                 <tr>
@@ -736,7 +736,7 @@ window.DefensaSlides = (function () {
               <div style="font-size:1.625rem;">🛡</div>
               <h3 style="font-size: clamp(1.062rem,1.4vw,1.375rem);color:var(--navy-900);">Seguridad</h3>
               <p style="font-size: clamp(0.844rem,1.1vw,1.0rem);color:var(--text-secondary);line-height:1.45;">
-                Roles institucionales aislados (<strong>5 roles RBAC</strong>, cookies JWT HttpOnly, aislamiento multi-tenant por nave y protección anti-IDOR).
+                Roles institucionales aislados (5 Roles)
               </p>
             </div>
             <div class="card clickable stagger-2" data-open-annex="anexo-26">
@@ -845,7 +845,7 @@ window.DefensaSlides = (function () {
               <h3 style="font-size:1.12rem;color:var(--navy-900);">✔ Conclusiones</h3>
               <p style="font-size:0.86rem;line-height:1.42;"><strong>1. Diagnóstico validado (α = 0,87):</strong> El registro manual en papel generaba 70% de dificultad de acceso, 80% de lentitud, 70% de duplicidad y nula trazabilidad en rondas, sustentando el flujo optimizado.</p>
               <p style="font-size:0.86rem;line-height:1.42;"><strong>2. Arquitectura hexagonal desacoplada:</strong> Las 4 capas con dominio puro (0 dependencias externas) en Next.js, TypeScript, Prisma y MySQL permitieron integrar parsers heurísticos, reportes PDF/Excel, SMTP y logs.</p>
-              <p style="font-size:0.86rem;line-height:1.42;"><strong>3. Implementación y rendimiento:</strong> Ejecutada en 5 fases y 4 sprints (14 RF, 8 RNF, 5 roles RBAC multi-tenant), logrando 100% en caja negra, respuestas &lt; 300 ms (prom. 214,17 ms) y 94,29% de aceptación.</p>
+              <p style="font-size:0.86rem;line-height:1.42;"><strong>3. Implementación y rendimiento:</strong> Ejecutada en 5 fases y 4 sprints (14 RF, 8 RNF, 5 roles RBAC), logrando 100% en caja negra, respuestas &lt; 300 ms (prom. 214,17 ms) y 94,29% de aceptación.</p>
               <p style="font-size:0.86rem;line-height:1.42;"><strong>4. Despliegue y transferencia:</strong> Operación autónoma en Windows 10 Pro con autoarranque, auditoría en tiempo real y entrega de 3 manuales oficiales (Directivos, Supervisores y TICs).</p>
             </div>
 
